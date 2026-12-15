@@ -41,7 +41,7 @@ export default function Header() {
 
         <div className="nav-links">
           {LINKS.map(([href, label]) => <Link key={href} href={href} className="nav-link" aria-current={current(href)}>{label}</Link>)}
-          <div ref={campRef} className="nav-split" style={{ position: "relative" }}>
+          <div ref={campRef} className="nav-split" style={{ position: "relative" }} onMouseEnter={() => setCamp(true)} onMouseLeave={() => setCamp(false)}>
             <Link href="/campaigns" className="nav-link" aria-current={current("/campaigns")}>Campaigns</Link>
             <button className="nav-link nav-caret" aria-label="Show campaigns" aria-expanded={camp} onClick={() => setCamp((c) => !c)}><Chevron /></button>
             <AnimatePresence>

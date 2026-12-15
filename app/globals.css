@@ -309,7 +309,7 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
 .polaroid span{display:block;text-align:center;font-weight:700;margin-top:8px}
 .polaroid.p0{left:2%;top:10%}.polaroid.p1{left:28%;top:0;z-index:2}.polaroid.p2{right:2%;top:14%}
-.sticker{position:absolute;left:8%;bottom:4%;z-index:3;width:120px;height:120px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-content:center;text-align:center;rotate:-10deg;box-shadow:0 12px 28px rgba(227,6,19,.3)}
+.sticker{position:absolute;left:-2%;top:-2%;z-index:3;width:120px;height:120px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-content:center;text-align:center;rotate:-10deg;box-shadow:0 12px 28px rgba(227,6,19,.3)}
 .sticker::before{content:"";position:absolute;inset:6px;border-radius:50%;border:2px dashed rgba(255,255,255,.6);animation:spin 18s linear infinite}
 .sticker b{font-size:38px;line-height:1}.sticker span{font-size:13px;font-weight:600}
 .fan .paw.a{left:auto;right:4%;top:auto;bottom:6%;z-index:3}
@@ -427,7 +427,9 @@ h1,h2,h3,p,figure,blockquote{margin:0}
 .tile small{display:block;font-size:13px;opacity:.75}.tile b{font-size:17px;word-break:break-word}
 
 /* ---------- ways to help + volunteer ---------- */
-.duo{position:relative;min-height:clamp(380px,42vw,560px)}
+.duo{position:relative;aspect-ratio:1}
+/* cap the art box at its laptop size so wide (2K) columns don't stretch the blob/fan */
+.duo,.fan,.hero-media{width:100%;max-width:600px;justify-self:center}
 .duo-main{position:absolute;inset:4% 6% 16% 8%;border-radius:46% 54% 42% 58% / 52% 44% 56% 48%;overflow:hidden;box-shadow:0 30px 60px rgba(22,59,51,.18);background:var(--sand)}
 .duo-inset{position:absolute;right:0;bottom:2%;width:46%;aspect-ratio:4/3;border-radius:26px;overflow:hidden;border:8px solid #fff;box-shadow:0 16px 36px rgba(0,0,0,.16);z-index:2}
 .help-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;align-self:stretch}
@@ -722,3 +724,5 @@ h1,h2,h3,p,figure,blockquote{margin:0}
   .rcard .icon-tile{width:44px;height:44px;border-radius:14px}
   .rcard .icon-tile img,.rcard .icon-tile svg{width:24px;height:24px}
 }
+.dropdown::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.nav-split{border-radius:999px;transition:background .18s var(--ease)}.nav-split:hover{background:var(--cream)}.nav-split .nav-link:hover{background:transparent}
